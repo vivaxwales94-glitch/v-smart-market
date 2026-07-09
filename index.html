@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>V-SMART MARKET</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+
+  <div class="logo">
+    <h1>V-SMART MARKET</h1>
+  </div>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Categories</a>
+    <a href="seller.html">Seller</a>
+    <a href="#">Orders</a>
+    <a href="login.html">Login</a>
+  </nav>
+
+  <p>Buy & Sell Smart</p>
+
+</header>
+<section class="search-box">
+
+<input type="text" placeholder="Search products...">
+
+<button>Search</button>
+
+</section>
+<!-- CART -->
+  <section class="categories">
+
+<div class="category">📱 Electronics</div>
+
+<div class="category">👕 Fashion</div>
+
+<div class="category">💻 Computers</div>
+
+<div class="category">🏠 Home</div>
+
+<div class="category">🚗 Automotive</div>
+
+  </section>
+<div class="cart">
+  🛒 Cart: <span id="cartCount">0</span> items | Total: Tsh <span id="total">0</span>
+</div>
+<button onclick="goCheckout()" class="checkoutBtn">
+  Proceed to Checkout
+</button>
+<!-- PRODUCTS -->
+<section class="products">
+<div class="card">
+
+<span class="discount">-15%</span>
+
+<img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="Phone">
+
+<h3>Smartphone</h3>
+
+<p class="price">Tsh 300,000</p>
+
+<p class="rating">⭐⭐⭐⭐⭐ (4.9)</p>
+
+<p class="stock">✅ In Stock</p>
+
+<button onclick="addToCart('Smartphone',300000)">
+Add to Cart
+</button>
+
+</div>
+</section>
+<div id="newProducts"></div>
+<script src="app.js"></script>
+</body>
+</html>
